@@ -18,4 +18,4 @@ The code for both is private. I'm happy to walk through it.
 
 Python, TypeScript, React, SQL, PostgreSQL and PostGIS, FastAPI, Docker, LLM APIs, tool calling, MCP.
 
-[LinkedIn](https://www.linkedin.com/in/michael-espin-828372183/)
+[LinkedIn](https://www.linkedin.com/in/michaelespin/)
